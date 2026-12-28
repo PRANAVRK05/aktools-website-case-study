@@ -1,7 +1,13 @@
 # A.K. TOOLS — Corporate Website
 
 A modern corporate website developed for an industrial tooling and manufacturing business, designed to present its capabilities, products and facilities through a clear, responsive digital experience.
+## 🌐 Website Preview
 
+**OPEN THE A.K. TOOLS WEBSITE** - https://c4217c09.aktools-website.pages.dev/
+
+Explore the corporate website, its manufacturing capabilities, facilities, business information and enquiry experience.
+
+> Note: This link represents the hosted preview deployment. The official custom-domain production launch remains subject to domain verification.
 ## Project Overview
 
 The project focused on creating a professional corporate presence for A.K. TOOLS. The website was structured to communicate the company's engineering capabilities and manufacturing operations while giving prospective customers a straightforward way to explore the business and request a callback.
