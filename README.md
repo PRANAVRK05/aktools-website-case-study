@@ -3,7 +3,7 @@
 A modern corporate website developed for an industrial tooling and manufacturing business, designed to present its capabilities, products and facilities through a clear, responsive digital experience.
 ## 🌐 Website Preview
 
-**OPEN THE A.K. TOOLS WEBSITE** - https://c4217c09.aktools-website.pages.dev/
+**OPEN THE A.K. TOOLS WEBSITE** - https://staging.aktools-website.pages.dev/
 
 Explore the corporate website, its manufacturing capabilities, facilities, business information and enquiry experience.
 
